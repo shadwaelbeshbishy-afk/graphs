@@ -1,0 +1,120 @@
+{
+    "Cairo": [
+        "Giza",
+        "Qalyubia",
+        "Suez",
+        "Fayoum"
+    ],
+    "Giza": [
+        "Cairo",
+        "Fayoum",
+        "Beni Suef",
+        "Minya"
+    ],
+    "Alexandria": [
+        "Beheira",
+        "Matrouh"
+    ],
+    "Beheira": [
+        "Alexandria",
+        "Kafr El Sheikh",
+        "Gharbia"
+    ],
+    "Kafr El Sheikh": [
+        "Beheira",
+        "Gharbia",
+        "Dakahlia"
+    ],
+    "Gharbia": [
+        "Kafr El Sheikh",
+        "Menofia",
+        "Qalyubia"
+    ],
+    "Menofia": [
+        "Gharbia",
+        "Qalyubia"
+    ],
+    "Qalyubia": [
+        "Cairo",
+        "Menofia",
+        "Sharqia"
+    ],
+    "Sharqia": [
+        "Qalyubia",
+        "Ismailia",
+        "Dakahlia"
+    ],
+    "Dakahlia": [
+        "Sharqia",
+        "Damietta",
+        "Kafr El Sheikh"
+    ],
+    "Damietta": [
+        "Dakahlia",
+        "Port Said"
+    ],
+    "Port Said": [
+        "Damietta",
+        "Ismailia"
+    ],
+    "Ismailia": [
+        "Sharqia",
+        "Suez",
+        "North Sinai"
+    ],
+    "Suez": [
+        "Cairo",
+        "Ismailia",
+        "South Sinai"
+    ],
+    "South Sinai": [
+        "Suez",
+        "Red Sea"
+    ],
+    "North Sinai": [
+        "Ismailia"
+    ],
+    "Fayoum": [
+        "Cairo",
+        "Giza",
+        "Beni Suef"
+    ],
+    "Beni Suef": [
+        "Fayoum",
+        "Minya"
+    ],
+    "Minya": [
+        "Beni Suef",
+        "Assiut"
+    ],
+    "Assiut": [
+        "Minya",
+        "Sohag"
+    ],
+    "Sohag": [
+        "Assiut",
+        "Qena"
+    ],
+    "Qena": [
+        "Sohag",
+        "Luxor"
+    ],
+    "Luxor": [
+        "Qena",
+        "Aswan"
+    ],
+    "Aswan": [
+        "Luxor"
+    ],
+    "Red Sea": [
+        "South Sinai",
+        "Qena"
+    ],
+    "Matrouh": [
+        "Alexandria"
+    ],
+    "New Valley": [
+        "Minya",
+        "Aswan"
+    ]
+}
